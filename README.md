@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/alianisreyesr/csa-assurance-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/alianisreyesr/csa-assurance-planner/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/csa-assurance-planner/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/csa-assurance-planner/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-2E7D32?style=flat)](https://github.com/alianisreyesr/csa-assurance-planner/releases/tag/v1.0.0)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/csa-assurance-planner/)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat&logo=fastapi&logoColor=white)
@@ -14,7 +16,7 @@
 
 *Risk-proportionate Computer Software Assurance planning for GxP systems — full-stack prototype (synthetic data)*
 
-[Screenshots](#portfolio-preview) · [Quick Start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [CSA Alignment](#csa-alignment) · [API Surface](#api-surface)
+[**Live Demo**](https://alianisreyesr.github.io/csa-assurance-planner/) · [Screenshots](#portfolio-preview) · [Quick Start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [CSA Alignment](#csa-alignment) · [API Surface](#api-surface)
 
 </div>
 
@@ -26,7 +28,9 @@
 
 ## Portfolio preview
 
-![Synthetic CSA assurance planning dashboard](docs/assets/dashboard.png)
+| Assurance planning dashboard | New CSA plan intake |
+|---|---|
+| ![Synthetic CSA assurance planning dashboard](docs/assets/dashboard.png) | ![New CSA assurance plan intake form](docs/assets/new-plan.png) |
 
 See the [case study](docs/CASE_STUDY.md) for the business problem, users, decisions, evidence, and production boundary.
 
