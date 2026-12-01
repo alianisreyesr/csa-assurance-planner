@@ -28,9 +28,16 @@
 
 ## Portfolio preview
 
-| Assurance planning dashboard | New CSA plan intake |
-|---|---|
-| ![Synthetic CSA assurance planning dashboard](docs/assets/dashboard.png) | ![New CSA assurance plan intake form](docs/assets/new-plan.png) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><b>Assurance planning dashboard</b></td>
+    <td width="50%" align="center"><b>New CSA plan intake</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/dashboard.png" alt="Synthetic CSA assurance planning dashboard" /></td>
+    <td width="50%"><img src="docs/assets/new-plan.png" alt="New CSA assurance plan intake form" /></td>
+  </tr>
+</table>
 
 See the [case study](docs/CASE_STUDY.md) for the business problem, users, decisions, evidence, and production boundary.
 
