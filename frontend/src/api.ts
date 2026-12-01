@@ -8,7 +8,7 @@ import type {
 
 import { demoApi } from "./demoApi";
 
-const API = "/api";
+const API = import.meta.env.VITE_API_URL || "/api";
 const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 
 export class ApiError extends Error {
