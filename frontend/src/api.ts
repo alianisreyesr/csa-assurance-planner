@@ -6,7 +6,10 @@ import type {
   Summary,
 } from "./types";
 
+import { demoApi } from "./demoApi";
+
 const API = "/api";
+const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 
 export class ApiError extends Error {
   status: number;
@@ -45,7 +48,7 @@ async function request<T>(
   return response.json() as Promise<T>;
 }
 
-export const api = {
+const liveApi = {
   health: () => request<{ status: string; data_boundary: string }>("/health"),
   summary: () => request<Summary>("/summary"),
   listAssessments: (status?: string) =>
@@ -72,3 +75,5 @@ export const api = {
       assessmentId ? `/audit-log?assessment_id=${assessmentId}` : "/audit-log",
     ),
 };
+
+export const api = DEMO_MODE ? demoApi : liveApi;
